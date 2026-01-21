@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html>
+<body>
+  <h2>Universal Page Viewer</h2>
+  <input id="url" placeholder="https://example.com" style="width:80%">
+  <button onclick="go()">View</button>
+
+  <script>
+    function go() {
+      const u = document.getElementById("url").value;
+      const viewer = "https://textise.net/showtext.aspx?strURL=";
+      window.open(viewer + encodeURIComponent(u), "_blank");
+    }
+  </script>
+</body>
+</html>
